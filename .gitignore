@@ -1,0 +1,7 @@
+__pycache__/
+.sfx_cache/
+build/
+pacman_session.json
+pacman_highscore.json
+*.mp3
+*.wav
